@@ -31,7 +31,7 @@
 4. Enable the package, if you do not receive any errors, then you did it right!
 
 ### Install the "Scripts" package to run scripts from many different programming languages in Atom.
-_NOTE: THIS PACKAGE DOES NOT HAVE THE CAPABILITY TO RUN programs which receive user input (STDIN)_
+_NOTE: THIS PACKAGE DOES NOT HAVE THE CAPABILITY TO RUN programs which receive user input (STDIN), however it will tell you how long your package takes to run without any additional scripting._
 1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
 2. Search and install "Scripts".
 

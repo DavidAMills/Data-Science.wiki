@@ -31,4 +31,6 @@
 4. Enable the package, if you do not receive any errors, then you did it right!
 
 ### Install the "Scripts" package to run scripts from many different programming languages in Atom.
-_NOTE: THIS PACKAGE DOES NOT HAVE THE CAPABILITY TO RUN "input()"!_
+_NOTE: THIS PACKAGE DOES NOT HAVE THE CAPABILITY TO RUN programs which receive user input (STDIN)_
+
+### Install the "Hydrogen" package for interactive coding in Python, R, Javascript, and other Jupyter kernels.

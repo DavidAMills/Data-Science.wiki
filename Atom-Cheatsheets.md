@@ -29,6 +29,8 @@
 <tr>
 <th> Ctrl + Enter </th>
 <th> Runs a single line of code. </th>
+</tr>
+<tr>
 <th> Alt + Ctrl + Shft + Enter </th>
 <th> Runs all lines of code. </th>
 </tr>

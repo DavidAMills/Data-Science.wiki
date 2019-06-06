@@ -2,6 +2,7 @@
 
 ## SOFTWARE
 1. "Atom" is my go to text-editor for programming.
+2. "Python" is a programming language.
 
 ### Enable running Python from the command prompt in Win 10
 1. Click the "Start Menu".

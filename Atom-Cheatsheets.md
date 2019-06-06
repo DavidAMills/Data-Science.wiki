@@ -1,6 +1,6 @@
 # Welcome to the Atom Cheatsheets!
 
-## Hotkeys
+## Basic Atom Hotkeys
 <table>
 <tr>
 <th> Ctrl + N </th>
@@ -10,8 +10,13 @@
 <th> Ctrl + S </th>
 <th> Saves the file. </th>
 </tr>
+</table>
+## Scripts Atom Hotkeys
 <tr>
 <th> Ctrl + Shft + B </th>
-<th> Runs a script (Requires "Scripts" package.). </th>
+<th> Runs a script. </th>
 </tr>
-</table>
+<tr>
+<th> Ctrl + Q </th>
+<th> Stops a script. </th>
+</tr>

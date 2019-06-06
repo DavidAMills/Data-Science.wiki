@@ -11,6 +11,7 @@
 <th> Saves the file. </th>
 </tr>
 </table>
+
 ## Scripts Atom Hotkeys
 <table>
 <tr>

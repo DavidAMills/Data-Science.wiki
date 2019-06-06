@@ -12,6 +12,6 @@
 </tr>
 <tr>
 <th> Ctrl + Shft + B </th>
-<th> Runs a script (Requires "Scripts" packages.). </th>
+<th> Runs a script (Requires "Scripts" package.). </th>
 </tr>
 </table>

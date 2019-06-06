@@ -31,3 +31,4 @@
 4. Enable the package, if you do not receive any errors, then you did it right!
 
 ### Install the "Scripts" package to run scripts from many different programming languages in Atom.
+_NOTE: THIS PACKAGE WILL NOT LET YOU RECEIVE USER INPUT IN PYTHON WHEN RUNNING A SCRIPT IN ATOM._

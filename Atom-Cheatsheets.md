@@ -12,7 +12,7 @@
 </tr>
 </table>
 
-## Scripts Atom Hotkeys
+## "Scripts" Package Hotkeys
 <table>
 <tr>
 <th> Ctrl + Shft + B </th>

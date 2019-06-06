@@ -23,3 +23,13 @@
 <th> Stops a script. </th>
 </tr>
 </table>
+
+## "Hydrogen" Package Hotkeys
+<table>
+<tr>
+<th> Ctrl + Enter </th>
+<th> Runs a single line of code. </th>
+<th> Alt + Ctrl + Shft + Enter </th>
+<th> Runs all lines of code. </th>
+</tr>
+</table>

@@ -17,20 +17,27 @@
 2. In the command prompt, navigate to the directory where get-pip.py is.
 3. Type "python get-pip.py"
 4. Follow the same directions as above for adding the directory containing pip (it's the same path to the python directory/Scripts).
-5. Open a new command prompt and type "pip --version", if it says the version, then you did it right!
+5. Open a new command prompt and type/run "pip --version", if it says the version, then you did it right!
 
 ### Install Python Language Server in Win 10
-1. Open the command prompt and type "python -m pip install python-language-server[all]"
+1. Open the command prompt and type/run "python -m pip install python-language-server[all]"
 
 ## ATOM Packages
 
 ### Install the "ide-python" package to enable Python Language Support for Atom-IDE.
 1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
-2. Search and install ide-python.
+2. Search and install "ide-python".
 3. Under Settings, set the path to the path for your python directory.
 4. Enable the package, if you do not receive any errors, then you did it right!
 
 ### Install the "Scripts" package to run scripts from many different programming languages in Atom.
 _NOTE: THIS PACKAGE DOES NOT HAVE THE CAPABILITY TO RUN programs which receive user input (STDIN)_
+1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
+2. Search and install "Scripts".
 
+# IN PROGRESS, DOES NOT WORK!
 ### Install the "Hydrogen" package for interactive coding in Python, R, Javascript, and other Jupyter kernels.
+1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
+2. Search and install "Scripts".
+3. Open the command prompt and type/run "python -m pip install ipykernel".
+4. Then, type/run "python -m ipykernel install --user".

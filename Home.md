@@ -1,6 +1,6 @@
 # Welcome to the Data-Science wiki!
 
-## Enable running Python from the command prompt in Windows 10
+## Enable running Python from the command prompt in Win 10
 1. Click the "Start Menu".
 2. Type "Advanced System Settings" and press enter.
 3. Click "Environment Variables.

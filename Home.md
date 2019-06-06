@@ -1,5 +1,8 @@
 # Welcome to the Data-Science wiki!
 
+## SOFTWARE
+1. "Atom" is my go to text-editor for programming.
+
 ### Enable running Python from the command prompt in Win 10
 1. Click the "Start Menu".
 2. Type "Advanced System Settings" and press enter.
@@ -12,5 +15,14 @@
 1. Download the get-pip.py file.
 2. In the command prompt, navigate to the directory where get-pip.py is.
 3. Type "python get-pip.py"
-4. Follow the same directions as above for adding the directory containing pip (it's the same path to the Python Directory/Scripts).
+4. Follow the same directions as above for adding the directory containing pip (it's the same path to the python directory/Scripts).
 5. Open a new command prompt and type "pip --version", if it says the version, then you did it right!
+
+### Install Python Language Server in Win 10
+1. Open the command prompt and type "python -m pip install python-language-server[all]"
+
+### Install the ide-python package to enable Python Language Support for Atom-IDE.
+1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
+2. Search and install ide-python.
+3. Under Settings, set the path to the path for your python directory.
+4. Enable the package, if you do not receive any errors, then you did it right!

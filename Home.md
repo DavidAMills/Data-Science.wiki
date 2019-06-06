@@ -35,9 +35,11 @@ _NOTE: THIS PACKAGE DOES NOT HAVE THE CAPABILITY TO RUN programs which receive u
 1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
 2. Search and install "Scripts".
 
-# BELOW THIS LINE, IN PROGRESS, DOES NOT WORK!
 ### Install the "Hydrogen" package for interactive coding in Python, R, Javascript, and other Jupyter kernels.
 1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
 2. Search and install "Scripts".
 3. Open the command prompt and type/run "python -m pip install ipykernel".
 4. Then, type/run "python -m ipykernel install --user".
+5. If you receive a module error when you try to run a script, go to the command prompt and follow the next 2 steps.
+6. Type/run "apm uninstall hydrogen".
+7. Type/run "apm install hydrogen".

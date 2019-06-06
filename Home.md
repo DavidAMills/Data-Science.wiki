@@ -22,8 +22,12 @@
 ### Install Python Language Server in Win 10
 1. Open the command prompt and type "python -m pip install python-language-server[all]"
 
-### Install the ide-python package to enable Python Language Support for Atom-IDE.
+## ATOM Packages
+
+### Install the "ide-python" package to enable Python Language Support for Atom-IDE.
 1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
 2. Search and install ide-python.
 3. Under Settings, set the path to the path for your python directory.
 4. Enable the package, if you do not receive any errors, then you did it right!
+
+### Install the "Scripts" package to run scripts from many different programming languages in Atom.

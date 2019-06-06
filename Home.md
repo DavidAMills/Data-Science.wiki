@@ -35,7 +35,7 @@ _NOTE: THIS PACKAGE DOES NOT HAVE THE CAPABILITY TO RUN programs which receive u
 1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
 2. Search and install "Scripts".
 
-# IN PROGRESS, DOES NOT WORK!
+# BELOW THIS LINE, IN PROGRESS, DOES NOT WORK!
 ### Install the "Hydrogen" package for interactive coding in Python, R, Javascript, and other Jupyter kernels.
 1. If not already open, navigate to Packages:Settings View:Install Packages/Themes in the menu bar.
 2. Search and install "Scripts".

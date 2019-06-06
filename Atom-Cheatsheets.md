@@ -12,6 +12,7 @@
 </tr>
 </table>
 ## Scripts Atom Hotkeys
+<table>
 <tr>
 <th> Ctrl + Shft + B </th>
 <th> Runs a script. </th>
@@ -20,3 +21,4 @@
 <th> Ctrl + Q </th>
 <th> Stops a script. </th>
 </tr>
+</table>

@@ -10,6 +10,7 @@
 * Step 5: Run the command mklink "C:\Users\(User Name)\.atom" "(New Location Here)"
 
 From here on, your packages will also be installed in the correct directory.
+
 2. "Python" is a programming language.
 
 ### Enable running Python from the command prompt in Win 10

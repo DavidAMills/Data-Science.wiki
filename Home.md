@@ -2,6 +2,14 @@
 
 ## SOFTWARE
 1. "Atom" is my go to text-editor for programming.
+* Directions to create a symbolic link for .atom so it can run from a different drive (and be portable?).
+* Step 1: Download and install Atom.
+* Step 2: Copy the .atom folder (located in your Users directory) to the location you want it to run from.
+* Step 3: Delete the .atom folder from the Users directory.
+* Step 4: Open the command prompt as an administrator.
+* Step 5: Run the command mklink "C:\Users\(User Name)\.atom" "(New Location Here)"
+
+From here on, your packages will also be installed in the correct directory.
 2. "Python" is a programming language.
 
 ### Enable running Python from the command prompt in Win 10
